@@ -1,122 +1,81 @@
 # Anotador Pagos · v3
 
-Private web application for tracking weekly professional work, client payments
-and personal finances. Two users: `OWNER` and `CLIENT`. UI in Spanish, code in
-English.
+Para llevar las semanas de trabajo, los pagos del cliente y mis gastos sin acabar rebuscando entre mensajes y apuntes sueltos. Una web privada con dos cuentas fijas: **OWNER** y **CLIENT**. La interfaz está en español y el código, en inglés.
 
-Two fixed accounts, OWNER and CLIENT, both created from the server; there is
-no sign-up and no invitation flow. What it does, end to end: the OWNER writes
-and publishes a weekly report, records the CLIENT's payments after the money
-has arrived (PayPal, cash, transfer — labels, never a gateway), sees week by
-week what is covered, pending or paid twice, optionally asks the CLIENT to
-sign a payment already recorded (evidence, never money), closes the month and
-keeps their own expenses. The
-CLIENT reads their weeks, a coverage calendar, their payments with receipts
-and signatures, and signs when asked. Money received before the first week
-recorded here is kept as history with exactly the precision known — a month,
-not an invented day.
+Las cuentas se crean desde el servidor: aquí no hay registro ni invitaciones. El OWNER escribe y publica el informe semanal, apunta los pagos **cuando ya ha recibido el dinero** y ve qué semanas están cubiertas, pendientes o pagadas dos veces. También puede pedir al CLIENT que firme un pago registrado, cerrar el mes y llevar sus gastos. La firma deja constancia; no mueve dinero.
 
-What it deliberately does not do: keep the OWNER's *other* income up to date.
-There is no income form, no Twitch, no expectations, no income-source
-catalogue in the interface (BUSINESS_RULES BR-80). The CLIENT's PayPal
-payments are payments like any other.
+El CLIENT ve sus semanas, el calendario de cobertura, los pagos, justificantes y firmas, y firma cuando se lo piden. Los pagos anteriores a la primera semana se guardan con la precisión que se conoce: si solo sabemos el mes, se guarda el mes. Inventarse el día sería echarle imaginación de más, chacho.
 
-v3 merged two earlier codebases ([CHANGELOG_V3](docs/CHANGELOG_V3.md)); the
-schema is `supabase/schema/` (11 files by domain, [SCHEMA](supabase/SCHEMA.md));
-`supabase/migrations/` holds only the forward migrations a database that
-already exists needs to reach that state; the fifty-four migrations production
-went through are archived under the git tag `legacy-sql-0001-0054`
-([SQL_REWORK_CHANGELOG](docs/SQL_REWORK_CHANGELOG.md) §F). The
-final hardening pass is written up in [AUDIT_2026-09-15](docs/AUDIT_2026-09-15.md)
-and the V1 closing in [PROJECT_STATUS](docs/PROJECT_STATUS.md).
+Los otros ingresos del OWNER quedan fuera: no hay formulario de ingresos, Twitch, previsiones ni catálogo de fuentes en la interfaz (BUSINESS_RULES BR-80). Los pagos del CLIENT por PayPal se registran como cualquier otro pago.
 
-**The specification lives in [`docs/`](docs/)** — start with
-[PRODUCT_SPEC](docs/PRODUCT_SPEC.md), [BUSINESS_RULES](docs/BUSINESS_RULES.md)
-and [DATA_MODEL](docs/DATA_MODEL.md). Architectural decisions are in
-[`docs/adr/`](docs/adr/). Current state: [PROJECT_STATUS](docs/PROJECT_STATUS.md).
+## Dónde está el contexto
 
-## Running it
+La v3 juntó dos bases de código anteriores: [cambios de la v3](docs/CHANGELOG_V3.md). El esquema está en `supabase/schema/`, dividido en 11 archivos por dominio ([guía del esquema](supabase/SCHEMA.md)). En `supabase/migrations/` están las migraciones que necesita una base existente para llegar a ese estado. Las 54 migraciones históricas de producción se conservan en la etiqueta de Git `legacy-sql-0001-0054`: [reorganización de SQL, apartado F](docs/SQL_REWORK_CHANGELOG.md).
+
+La última revisión de seguridad está en [la auditoría del 15 de septiembre](docs/AUDIT_2026-09-15.md) y el cierre de la V1, en [el estado del proyecto](docs/PROJECT_STATUS.md).
+
+**La especificación vive en [`docs/`](docs/)**. Para entender las reglas, empieza por [la especificación de producto](docs/PRODUCT_SPEC.md), [las reglas de negocio](docs/BUSINESS_RULES.md) y [el modelo de datos](docs/DATA_MODEL.md). Las decisiones de arquitectura están en [`docs/adr/`](docs/adr/).
+
+## Cómo arrancarlo
 
 ```bash
 pnpm install
-cp .env.example .env.local          # fill in, or use the development providers
-pnpm check:env                      # says what is still missing, before anything runs
-pnpm db:bootstrap                   # apply migrations to DATABASE_URL
+cp .env.example .env.local          # rellena los valores o usa los proveedores de desarrollo
+pnpm check:env                      # te dice qué falta antes de arrancar
+pnpm db:bootstrap                   # aplica las migraciones a DATABASE_URL
 pnpm account:create --role owner  --email tu@correo.com     --username chosky --password '…' --name 'Nombre'
 pnpm account:create --role client --email cliente@correo.com --username nina   --password '…' --name 'Cliente'
 pnpm dev
 ```
 
-Without credentials the app serves `/configuracion`, which lists what is
-missing, rather than throwing from whichever route was asked for first.
+Si faltan credenciales, la app abre `/configuracion` y te enseña cuáles faltan.
 
-`pnpm db:seed` builds a realistic development dataset instead (never in
-production). Without Supabase credentials, set `AUTH_PROVIDER=local` and
-`STORAGE_PROVIDER=filesystem` in `.env.local` to run everything against a plain
-local PostgreSQL — see [ADR-014](docs/adr/014-direct-postgres-access.md).
+`pnpm db:seed` prepara datos realistas para desarrollo; no se usa en producción. Para arrancar sin credenciales de Supabase, pon `AUTH_PROVIDER=local` y `STORAGE_PROVIDER=filesystem` en `.env.local`: así funciona con un PostgreSQL local. Detalles en [ADR-014](docs/adr/014-direct-postgres-access.md).
 
-## Deploying it
+## Publicarlo
 
-[DEPLOYMENT](docs/DEPLOYMENT.md) is the runbook and says exactly which steps are
-still blocked on credentials. [SMOKE_TEST](docs/SMOKE_TEST.md) is the fifteen
-minutes to spend on a fresh deployment, and [RECOVERY](docs/RECOVERY.md) is how
-to get the data back.
+[La guía de despliegue](docs/DEPLOYMENT.md) explica los pasos y cuáles siguen pendientes de credenciales. [La prueba rápida](docs/SMOKE_TEST.md) cubre los quince minutos de comprobaciones tras un despliegue nuevo. [La guía de recuperación](docs/RECOVERY.md) explica cómo recuperar los datos.
 
 ```bash
-pnpm preflight                      # checks a deployment against the real services
+pnpm preflight                      # comprueba el despliegue contra los servicios reales
 ```
 
-## Backing it up
+## Guardar una copia y recuperarla
 
 ```bash
-pnpm backup ./copia-2026-09-06      # every row and every file, hashes verified
+pnpm backup ./copia-2026-09-06      # copia todas las filas y archivos, y verifica sus hashes
 RESTORE_EMPTY_DATABASE=YES RESTORE_DATABASE_URL=… pnpm restore ./copia-2026-09-06
 ```
 
-The restore refuses a database that already has rows, re-checks every financial
-invariant before committing, and rolls back — files included — if one fails. CI
-runs the whole drill on every push, so [RECOVERY](docs/RECOVERY.md) cannot
-quietly stop being true.
+La restauración exige una base sin filas, vuelve a comprobar las reglas de los datos financieros antes de confirmar y deshace la operación, incluidos los archivos, si algo falla. La integración continua prueba el recorrido completo en cada subida para comprobar que la recuperación sigue funcionando.
 
-## Importing history
+## Meter los pagos antiguos
 
-Money received before this installation's first week goes in through a JSON
-file and the same database function the app uses — never by hand:
+Los pagos anteriores a la primera semana se importan desde un JSON usando la misma función de base de datos que usa la app:
 
 ```bash
 pnpm tsx scripts/import-history.ts ./imports/historial.json --dry-run
 pnpm tsx scripts/import-history.ts ./imports/historial.json
 ```
 
-`scripts/history.example.json` is the format. Each payment has a stable
-`reference`, an amount, a method, and either a `date` or only a `month`
-(`monthTotal: true` when the amount is the month's total by that method and
-the individual payments are not known). The script classifies every line as
-`YA EXISTE`, `EXISTE PARCIAL`, `DISCREPANCIA` or `NO EXISTE` before writing,
-stops on any discrepancy, and is a no-op when run twice. `imports/` is
-ignored by git.
+El formato está en `scripts/history.example.json`. Cada pago lleva una `reference` estable, importe, método y una `date` o solo un `month`. Si únicamente se conoce el total mensual por método, usa `monthTotal: true`.
 
-## Checks
+Antes de escribir, el script clasifica cada línea como `YA EXISTE`, `EXISTE PARCIAL`, `DISCREPANCIA` o `NO EXISTE`. Se para si encuentra discrepancias y repetirlo no duplica los pagos. Git ignora la carpeta `imports/`.
+
+## Comprobar que todo cuadra
 
 ```bash
-pnpm check                          # lint · typecheck · unit (+ dom) · build
+pnpm check                          # lint · tipos · pruebas unitarias y de DOM · compilación
 pnpm test:integration && pnpm test:rls
 pnpm test:e2e
 ```
 
-Integration and RLS suites run against a real PostgreSQL 16
-(`TEST_DATABASE_URL`) rebuilt from the migrations; E2E seeds the development
-database and drives Chromium desktop and WebKit iPhone. The integration
-suite includes the recovery drill with real bytes (backup → destroy → restore
-→ byte-for-byte check, `tests/integration/recovery-drill.test.ts`), a
-property test over random money operations, and the RPC↔TypeScript contract
-check.
+Las pruebas de integración y RLS usan PostgreSQL 16 real (`TEST_DATABASE_URL`), reconstruido desde las migraciones. Las pruebas de principio a fin cargan datos de desarrollo y usan Chromium en escritorio y WebKit con un perfil de iPhone.
 
-`pnpm package` writes `deliverables/anotador-pagos-v1-final.zip` and refuses if any
-value from `.env.local` appears in a file that was about to go in.
+La integración incluye una recuperación con archivos reales: copia → borrado → restauración → comparación byte a byte (`tests/integration/recovery-drill.test.ts`). También prueba operaciones aleatorias de dinero y que el contrato entre RPC y TypeScript siga coincidiendo.
 
-## This app does not move money
+`pnpm package` genera `deliverables/anotador-pagos-v1-final.zip` y se niega a empaquetar si detecta un valor de `.env.local` dentro de los archivos que iba a incluir.
 
-It records payments the OWNER has already received. PayPal, cash and transfer
-are labels, not integrations: there is no gateway, no checkout and no card
-handling anywhere, and there should never be one.
+## El dinero se apunta cuando ya ha llegado
+
+La app registra pagos que el OWNER ya ha recibido. PayPal, efectivo y transferencia son etiquetas: no hay pasarela, proceso de cobro ni manejo de tarjetas, y no debe añadirse ninguno.
