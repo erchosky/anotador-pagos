@@ -1,0 +1,5273 @@
+{
+ "periods": [
+  {
+   "starts_on": "2025-06-08",
+   "ends_on": "2025-06-14",
+   "month_key": "2025-06-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-06-15",
+   "ends_on": "2025-06-21",
+   "month_key": "2025-06-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-06-22",
+   "ends_on": "2025-06-30",
+   "month_key": "2025-06-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-07-01",
+   "ends_on": "2025-07-07",
+   "month_key": "2025-07-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-07-08",
+   "ends_on": "2025-07-14",
+   "month_key": "2025-07-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-07-15",
+   "ends_on": "2025-07-21",
+   "month_key": "2025-07-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-07-22",
+   "ends_on": "2025-07-31",
+   "month_key": "2025-07-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-08-01",
+   "ends_on": "2025-08-07",
+   "month_key": "2025-08-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-08-08",
+   "ends_on": "2025-08-14",
+   "month_key": "2025-08-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-08-15",
+   "ends_on": "2025-08-21",
+   "month_key": "2025-08-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-08-22",
+   "ends_on": "2025-08-31",
+   "month_key": "2025-08-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-09-01",
+   "ends_on": "2025-09-07",
+   "month_key": "2025-09-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-09-08",
+   "ends_on": "2025-09-14",
+   "month_key": "2025-09-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-09-15",
+   "ends_on": "2025-09-21",
+   "month_key": "2025-09-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-09-22",
+   "ends_on": "2025-09-30",
+   "month_key": "2025-09-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-10-01",
+   "ends_on": "2025-10-07",
+   "month_key": "2025-10-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-10-08",
+   "ends_on": "2025-10-14",
+   "month_key": "2025-10-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-10-15",
+   "ends_on": "2025-10-21",
+   "month_key": "2025-10-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-10-22",
+   "ends_on": "2025-10-31",
+   "month_key": "2025-10-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-11-01",
+   "ends_on": "2025-11-07",
+   "month_key": "2025-11-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-11-08",
+   "ends_on": "2025-11-14",
+   "month_key": "2025-11-01",
+   "amount_due_minor": "1875",
+   "status": "PAID",
+   "voided": false,
+   "allocated": "1875"
+  },
+  {
+   "starts_on": "2025-11-15",
+   "ends_on": "2025-11-21",
+   "month_key": "2025-11-01",
+   "amount_due_minor": "1875",
+   "status": "PAID",
+   "voided": false,
+   "allocated": "1875"
+  },
+  {
+   "starts_on": "2025-11-22",
+   "ends_on": "2025-11-30",
+   "month_key": "2025-11-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-12-01",
+   "ends_on": "2025-12-07",
+   "month_key": "2025-12-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-12-08",
+   "ends_on": "2025-12-14",
+   "month_key": "2025-12-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-12-15",
+   "ends_on": "2025-12-21",
+   "month_key": "2025-12-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2025-12-22",
+   "ends_on": "2025-12-31",
+   "month_key": "2025-12-01",
+   "amount_due_minor": "1875",
+   "status": "PAID",
+   "voided": false,
+   "allocated": "1875"
+  },
+  {
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-01-07",
+   "month_key": "2026-01-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "9375"
+  },
+  {
+   "starts_on": "2026-01-08",
+   "ends_on": "2026-01-14",
+   "month_key": "2026-01-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-01-15",
+   "ends_on": "2026-01-21",
+   "month_key": "2026-01-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-01-22",
+   "ends_on": "2026-01-31",
+   "month_key": "2026-01-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-02-01",
+   "ends_on": "2026-02-07",
+   "month_key": "2026-02-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-02-08",
+   "ends_on": "2026-02-14",
+   "month_key": "2026-02-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-02-15",
+   "ends_on": "2026-02-21",
+   "month_key": "2026-02-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "6500"
+  },
+  {
+   "starts_on": "2026-02-22",
+   "ends_on": "2026-02-28",
+   "month_key": "2026-02-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-03-01",
+   "ends_on": "2026-03-07",
+   "month_key": "2026-03-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-03-08",
+   "ends_on": "2026-03-14",
+   "month_key": "2026-03-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-03-15",
+   "ends_on": "2026-03-21",
+   "month_key": "2026-03-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-03-22",
+   "ends_on": "2026-03-31",
+   "month_key": "2026-03-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-04-01",
+   "ends_on": "2026-04-07",
+   "month_key": "2026-04-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-04-08",
+   "ends_on": "2026-04-14",
+   "month_key": "2026-04-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-04-15",
+   "ends_on": "2026-04-21",
+   "month_key": "2026-04-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7000"
+  },
+  {
+   "starts_on": "2026-04-22",
+   "ends_on": "2026-04-30",
+   "month_key": "2026-04-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-05-01",
+   "ends_on": "2026-05-07",
+   "month_key": "2026-05-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-05-08",
+   "ends_on": "2026-05-14",
+   "month_key": "2026-05-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-05-15",
+   "ends_on": "2026-05-21",
+   "month_key": "2026-05-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-05-22",
+   "ends_on": "2026-05-31",
+   "month_key": "2026-05-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-06-07",
+   "month_key": "2026-06-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-06-08",
+   "ends_on": "2026-06-14",
+   "month_key": "2026-06-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-06-15",
+   "ends_on": "2026-06-21",
+   "month_key": "2026-06-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-06-22",
+   "ends_on": "2026-06-30",
+   "month_key": "2026-06-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-07-07",
+   "month_key": "2026-07-01",
+   "amount_due_minor": "1875",
+   "status": "OVERPAID",
+   "voided": false,
+   "allocated": "7500"
+  },
+  {
+   "starts_on": "2026-07-08",
+   "ends_on": "2026-07-14",
+   "month_key": "2026-07-01",
+   "amount_due_minor": "1875",
+   "status": "PENDING",
+   "voided": false,
+   "allocated": "0"
+  },
+  {
+   "starts_on": "2026-07-15",
+   "ends_on": "2026-07-21",
+   "month_key": "2026-07-01",
+   "amount_due_minor": "1875",
+   "status": "PENDING",
+   "voided": false,
+   "allocated": "0"
+  },
+  {
+   "starts_on": "2026-07-22",
+   "ends_on": "2026-07-31",
+   "month_key": "2026-07-01",
+   "amount_due_minor": "1875",
+   "status": "PENDING",
+   "voided": false,
+   "allocated": "0"
+  },
+  {
+   "starts_on": "2026-08-01",
+   "ends_on": "2026-08-07",
+   "month_key": "2026-08-01",
+   "amount_due_minor": "1875",
+   "status": "PENDING",
+   "voided": false,
+   "allocated": "0"
+  },
+  {
+   "starts_on": "2026-08-08",
+   "ends_on": "2026-08-14",
+   "month_key": "2026-08-01",
+   "amount_due_minor": "1875",
+   "status": "PENDING",
+   "voided": false,
+   "allocated": "0"
+  },
+  {
+   "starts_on": "2026-08-15",
+   "ends_on": "2026-08-21",
+   "month_key": "2026-08-01",
+   "amount_due_minor": "1875",
+   "status": "PENDING",
+   "voided": false,
+   "allocated": "0"
+  },
+  {
+   "starts_on": "2026-08-22",
+   "ends_on": "2026-08-31",
+   "month_key": "2026-08-01",
+   "amount_due_minor": "1875",
+   "status": "PENDING",
+   "voided": false,
+   "allocated": "0"
+  }
+ ],
+ "payments": [
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-06-09 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-06-16 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-06-23 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "3000",
+   "paid_at": "2025-06-30 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "3000",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "4500",
+   "paid_at": "2025-07-07 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "4500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "17500",
+   "paid_at": "2025-07-14 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "15000",
+   "refunded": "2500",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-07-21 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "REFUND",
+   "status": "RECORDED",
+   "amount_minor": "2500",
+   "paid_at": "2025-07-21 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": true,
+   "allocated": "0",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-07-28 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-08-04 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "15000",
+   "paid_at": "2025-08-11 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "15000",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-08-25 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-01 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-08 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-15 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "0",
+   "refunded": "7500",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-22 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "VOIDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-22 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "0",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "REFUND",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-22 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": true,
+   "allocated": "0",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-29 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-09-29 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-10-06 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-10-13 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-10-20 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-11-10 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-11-17 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-11-24 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-12-01 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-12-08 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "10000",
+   "paid_at": "2025-12-15 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "2500"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-12-22 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2025-12-29 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-01-05 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-01-12 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-01-19 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-01-26 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "6500",
+   "refunded": "1000",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-02-02 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "REFUND",
+   "status": "RECORDED",
+   "amount_minor": "1000",
+   "paid_at": "2026-02-02 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": true,
+   "allocated": "0",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-02-09 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-02-16 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-02-23 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-03-02 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-03-09 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-03-16 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-03-23 11:00:00+01",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7000",
+   "refunded": "500",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-03-30 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "REFUND",
+   "status": "RECORDED",
+   "amount_minor": "500",
+   "paid_at": "2026-03-30 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": true,
+   "allocated": "0",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-04-06 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-04-13 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-04-20 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-04-27 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-05-04 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-05-11 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-05-18 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "CASH",
+   "account": "Efectivo",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-05-25 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "BANK_TRANSFER",
+   "account": "Banco",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  },
+  {
+   "kind": "PAYMENT",
+   "status": "RECORDED",
+   "amount_minor": "7500",
+   "paid_at": "2026-06-01 12:00:00+02",
+   "reference": null,
+   "historical": false,
+   "date_precision": "DAY",
+   "month_total": false,
+   "method": "PAYPAL",
+   "account": "PayPal",
+   "is_refund": false,
+   "allocated": "7500",
+   "refunded": "0",
+   "available": "0"
+  }
+ ],
+ "allocations": [
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-06-08",
+   "paid_at": "2025-06-09 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-06-15",
+   "paid_at": "2025-06-16 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-06-22",
+   "paid_at": "2025-06-23 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "3000",
+   "week": "2025-07-01",
+   "paid_at": "2025-06-30 12:00:00+02",
+   "payment_amount": "3000",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "4500",
+   "week": "2025-07-01",
+   "paid_at": "2025-07-07 12:00:00+02",
+   "payment_amount": "4500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-07-08",
+   "paid_at": "2025-07-14 12:00:00+02",
+   "payment_amount": "17500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-07-15",
+   "paid_at": "2025-07-14 12:00:00+02",
+   "payment_amount": "17500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-07-22",
+   "paid_at": "2025-07-21 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-08-01",
+   "paid_at": "2025-07-28 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-08-08",
+   "paid_at": "2025-08-04 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-08-15",
+   "paid_at": "2025-08-11 12:00:00+02",
+   "payment_amount": "15000",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "15000",
+   "week": "2025-08-15",
+   "paid_at": "2025-08-11 12:00:00+02",
+   "payment_amount": "15000",
+   "by_refund": false
+  },
+  {
+   "kind": "REVERSAL",
+   "amount_minor": "15000",
+   "week": "2025-08-15",
+   "paid_at": "2025-08-11 12:00:00+02",
+   "payment_amount": "15000",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-08-22",
+   "paid_at": "2025-08-11 12:00:00+02",
+   "payment_amount": "15000",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-09-01",
+   "paid_at": "2025-08-25 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-09-08",
+   "paid_at": "2025-09-01 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-09-15",
+   "paid_at": "2025-09-08 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-09-22",
+   "paid_at": "2025-09-15 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "REVERSAL",
+   "amount_minor": "7500",
+   "week": "2025-09-22",
+   "paid_at": "2025-09-15 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": true
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-09-22",
+   "paid_at": "2025-09-22 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-10-01",
+   "paid_at": "2025-09-22 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "REVERSAL",
+   "amount_minor": "7500",
+   "week": "2025-10-01",
+   "paid_at": "2025-09-22 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-10-01",
+   "paid_at": "2025-09-29 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-10-08",
+   "paid_at": "2025-09-29 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-10-15",
+   "paid_at": "2025-10-06 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-10-22",
+   "paid_at": "2025-10-13 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-11-01",
+   "paid_at": "2025-10-20 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-11-22",
+   "paid_at": "2025-11-10 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-12-01",
+   "paid_at": "2025-11-17 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-12-08",
+   "paid_at": "2025-11-24 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2025-12-15",
+   "paid_at": "2025-12-01 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "1875",
+   "week": "2025-11-08",
+   "paid_at": "2025-12-08 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "1875",
+   "week": "2025-11-15",
+   "paid_at": "2025-12-08 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "1875",
+   "week": "2025-12-22",
+   "paid_at": "2025-12-08 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "1875",
+   "week": "2026-01-01",
+   "paid_at": "2025-12-08 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-01-01",
+   "paid_at": "2025-12-15 11:00:00+01",
+   "payment_amount": "10000",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-01-08",
+   "paid_at": "2025-12-22 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-01-15",
+   "paid_at": "2025-12-29 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-01-22",
+   "paid_at": "2026-01-05 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-02-01",
+   "paid_at": "2026-01-12 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-02-08",
+   "paid_at": "2026-01-19 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-02-15",
+   "paid_at": "2026-01-26 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "REVERSAL",
+   "amount_minor": "1000",
+   "week": "2026-02-15",
+   "paid_at": "2026-01-26 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": true
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-02-22",
+   "paid_at": "2026-02-02 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-03-01",
+   "paid_at": "2026-02-09 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-03-08",
+   "paid_at": "2026-02-16 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-03-15",
+   "paid_at": "2026-02-23 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-03-22",
+   "paid_at": "2026-03-02 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-04-01",
+   "paid_at": "2026-03-09 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-04-08",
+   "paid_at": "2026-03-16 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-04-15",
+   "paid_at": "2026-03-23 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "REVERSAL",
+   "amount_minor": "500",
+   "week": "2026-04-15",
+   "paid_at": "2026-03-23 11:00:00+01",
+   "payment_amount": "7500",
+   "by_refund": true
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-04-22",
+   "paid_at": "2026-03-30 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-05-01",
+   "paid_at": "2026-04-06 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-05-08",
+   "paid_at": "2026-04-13 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-05-15",
+   "paid_at": "2026-04-20 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-05-22",
+   "paid_at": "2026-04-27 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-06-01",
+   "paid_at": "2026-05-04 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-06-08",
+   "paid_at": "2026-05-11 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-06-15",
+   "paid_at": "2026-05-18 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-06-22",
+   "paid_at": "2026-05-25 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  },
+  {
+   "kind": "ALLOCATION",
+   "amount_minor": "7500",
+   "week": "2026-07-01",
+   "paid_at": "2026-06-01 12:00:00+02",
+   "payment_amount": "7500",
+   "by_refund": false
+  }
+ ],
+ "balances": [
+  {
+   "name": "Banco",
+   "balance_minor": "254500"
+  },
+  {
+   "name": "Efectivo",
+   "balance_minor": "4800"
+  },
+  {
+   "name": "PayPal",
+   "balance_minor": "67500"
+  }
+ ],
+ "transactions": [
+  {
+   "type": "OPENING",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-02",
+   "gross_amount_minor": "5000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "5000",
+   "description": "Saldo inicial",
+   "category": null,
+   "source": "INITIAL",
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "OPENING",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-02",
+   "gross_amount_minor": "120000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "120000",
+   "description": "Saldo inicial",
+   "category": null,
+   "source": "INITIAL",
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-09",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-15",
+   "gross_amount_minor": "4200",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4200",
+   "description": "Compra 1",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "TRANSFER",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-15",
+   "gross_amount_minor": "20000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "20000",
+   "description": "Retirada PayPal",
+   "category": null,
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-16",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-23",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-06-30",
+   "gross_amount_minor": "3000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "3000",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-07-07",
+   "gross_amount_minor": "4500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-07-14",
+   "gross_amount_minor": "17500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "17500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2025-07-15",
+   "gross_amount_minor": "4300",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4300",
+   "description": "Compra 2",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-07-21",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "REFUND",
+   "status": "ACTIVE",
+   "occurred_on": "2025-07-21",
+   "gross_amount_minor": "2500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "2500",
+   "description": "Reembolso al cliente",
+   "category": null,
+   "source": null,
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-07-28",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-08-04",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-08-11",
+   "gross_amount_minor": "15000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "15000",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2025-08-15",
+   "gross_amount_minor": "4400",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4400",
+   "description": "Compra 3",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-08-25",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-08-28",
+   "gross_amount_minor": "15000",
+   "fee_amount_minor": "500",
+   "net_amount_minor": "14500",
+   "description": "Twitch",
+   "category": null,
+   "source": "TWITCH",
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "ADJUSTMENT",
+   "status": "ACTIVE",
+   "occurred_on": "2025-08-28",
+   "gross_amount_minor": "131700",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "131700",
+   "description": "Conciliación Efectivo",
+   "category": null,
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-01",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-08",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-15",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-15",
+   "gross_amount_minor": "4500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4500",
+   "description": "Compra 4",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "TRANSFER",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-15",
+   "gross_amount_minor": "20000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "20000",
+   "description": "Retirada PayPal",
+   "category": null,
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "VOIDED",
+   "occurred_on": "2025-09-22",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-22",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "REFUND",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-22",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Reembolso al cliente",
+   "category": null,
+   "source": null,
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-29",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-09-29",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-10-06",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-10-13",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2025-10-15",
+   "gross_amount_minor": "4600",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4600",
+   "description": "Compra 5",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-10-20",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-11-10",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2025-11-15",
+   "gross_amount_minor": "4700",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4700",
+   "description": "Compra 6",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-11-17",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-11-24",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-12-01",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-12-08",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-12-15",
+   "gross_amount_minor": "10000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "10000",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2025-12-15",
+   "gross_amount_minor": "4800",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4800",
+   "description": "Compra 7",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "TRANSFER",
+   "status": "ACTIVE",
+   "occurred_on": "2025-12-15",
+   "gross_amount_minor": "20000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "20000",
+   "description": "Retirada PayPal",
+   "category": null,
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-12-22",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2025-12-29",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-01-05",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-01-12",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2026-01-15",
+   "gross_amount_minor": "4900",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "4900",
+   "description": "Compra 8",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-01-19",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-01-26",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-02-02",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "REFUND",
+   "status": "ACTIVE",
+   "occurred_on": "2026-02-02",
+   "gross_amount_minor": "1000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "1000",
+   "description": "Reembolso al cliente",
+   "category": null,
+   "source": null,
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-02-09",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2026-02-15",
+   "gross_amount_minor": "5000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "5000",
+   "description": "Compra 9",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-02-16",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-02-23",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-02",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-09",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-15",
+   "gross_amount_minor": "5100",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "5100",
+   "description": "Compra 10",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "TRANSFER",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-15",
+   "gross_amount_minor": "20000",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "20000",
+   "description": "Retirada PayPal",
+   "category": null,
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-16",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-23",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-30",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "REFUND",
+   "status": "ACTIVE",
+   "occurred_on": "2026-03-30",
+   "gross_amount_minor": "500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "500",
+   "description": "Reembolso al cliente",
+   "category": null,
+   "source": null,
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-04-06",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-04-13",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2026-04-15",
+   "gross_amount_minor": "5200",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "5200",
+   "description": "Compra 11",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-04-20",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-04-27",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-05-04",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-05-11",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "EXPENSE",
+   "status": "ACTIVE",
+   "occurred_on": "2026-05-15",
+   "gross_amount_minor": "5300",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "5300",
+   "description": "Compra 12",
+   "category": "Alimentación",
+   "source": null,
+   "from_payment": false,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-05-18",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-05-25",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  },
+  {
+   "type": "INCOME",
+   "status": "ACTIVE",
+   "occurred_on": "2026-06-01",
+   "gross_amount_minor": "7500",
+   "fee_amount_minor": "0",
+   "net_amount_minor": "7500",
+   "description": "Cobro del acuerdo",
+   "category": null,
+   "source": "CLIENT_WORK",
+   "from_payment": true,
+   "is_reversal": false
+  }
+ ],
+ "entries": [
+  {
+   "account": "Banco",
+   "amount_minor": "120000",
+   "occurred_on": "2025-06-02",
+   "type": "OPENING",
+   "description": "Saldo inicial"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "5000",
+   "occurred_on": "2025-06-02",
+   "type": "OPENING",
+   "description": "Saldo inicial"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2025-06-09",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4200",
+   "occurred_on": "2025-06-15",
+   "type": "EXPENSE",
+   "description": "Compra 1"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "20000",
+   "occurred_on": "2025-06-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "-20000",
+   "occurred_on": "2025-06-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-06-16",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2025-06-23",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "3000",
+   "occurred_on": "2025-06-30",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "4500",
+   "occurred_on": "2025-07-07",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "17500",
+   "occurred_on": "2025-07-14",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4300",
+   "occurred_on": "2025-07-15",
+   "type": "EXPENSE",
+   "description": "Compra 2"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-2500",
+   "occurred_on": "2025-07-21",
+   "type": "REFUND",
+   "description": "Reembolso al cliente"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2025-07-21",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-07-28",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2025-08-04",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "15000",
+   "occurred_on": "2025-08-11",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4400",
+   "occurred_on": "2025-08-15",
+   "type": "EXPENSE",
+   "description": "Compra 3"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2025-08-25",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "-131700",
+   "occurred_on": "2025-08-28",
+   "type": "ADJUSTMENT",
+   "description": "Conciliación Efectivo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "14500",
+   "occurred_on": "2025-08-28",
+   "type": "INCOME",
+   "description": "Twitch"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2025-09-01",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-09-08",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4500",
+   "occurred_on": "2025-09-15",
+   "type": "EXPENSE",
+   "description": "Compra 4"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2025-09-15",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "20000",
+   "occurred_on": "2025-09-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "-20000",
+   "occurred_on": "2025-09-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-7500",
+   "occurred_on": "2025-09-22",
+   "type": "REFUND",
+   "description": "Reembolso al cliente"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-09-22",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2025-09-22",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-09-29",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2025-09-29",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2025-10-06",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2025-10-13",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4600",
+   "occurred_on": "2025-10-15",
+   "type": "EXPENSE",
+   "description": "Compra 5"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-10-20",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-11-10",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4700",
+   "occurred_on": "2025-11-15",
+   "type": "EXPENSE",
+   "description": "Compra 6"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2025-11-17",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2025-11-24",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-12-01",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-12-08",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4800",
+   "occurred_on": "2025-12-15",
+   "type": "EXPENSE",
+   "description": "Compra 7"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "20000",
+   "occurred_on": "2025-12-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "-20000",
+   "occurred_on": "2025-12-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "10000",
+   "occurred_on": "2025-12-15",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2025-12-22",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2025-12-29",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-01-05",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2026-01-12",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-4900",
+   "occurred_on": "2026-01-15",
+   "type": "EXPENSE",
+   "description": "Compra 8"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2026-01-19",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2026-01-26",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-1000",
+   "occurred_on": "2026-02-02",
+   "type": "REFUND",
+   "description": "Reembolso al cliente"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2026-02-02",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2026-02-09",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-5000",
+   "occurred_on": "2026-02-15",
+   "type": "EXPENSE",
+   "description": "Compra 9"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-02-16",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2026-02-23",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2026-03-02",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-03-09",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-5100",
+   "occurred_on": "2026-03-15",
+   "type": "EXPENSE",
+   "description": "Compra 10"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "20000",
+   "occurred_on": "2026-03-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "-20000",
+   "occurred_on": "2026-03-15",
+   "type": "TRANSFER",
+   "description": "Retirada PayPal"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-03-16",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2026-03-23",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "-500",
+   "occurred_on": "2026-03-30",
+   "type": "REFUND",
+   "description": "Reembolso al cliente"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-03-30",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2026-04-06",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2026-04-13",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-5200",
+   "occurred_on": "2026-04-15",
+   "type": "EXPENSE",
+   "description": "Compra 11"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-04-20",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2026-04-27",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2026-05-04",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-05-11",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "-5300",
+   "occurred_on": "2026-05-15",
+   "type": "EXPENSE",
+   "description": "Compra 12"
+  },
+  {
+   "account": "Efectivo",
+   "amount_minor": "7500",
+   "occurred_on": "2026-05-18",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "Banco",
+   "amount_minor": "7500",
+   "occurred_on": "2026-05-25",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  },
+  {
+   "account": "PayPal",
+   "amount_minor": "7500",
+   "occurred_on": "2026-06-01",
+   "type": "INCOME",
+   "description": "Cobro del acuerdo"
+  }
+ ],
+ "lots": [
+  {
+   "account": "Banco",
+   "source": "INITIAL",
+   "lot_date": "2025-06-02",
+   "amount_minor": "120000",
+   "status": "ACTIVE",
+   "consumed": "57000"
+  },
+  {
+   "account": "Efectivo",
+   "source": "INITIAL",
+   "lot_date": "2025-06-02",
+   "amount_minor": "5000",
+   "status": "ACTIVE",
+   "consumed": "5000"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-06-09",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-06-09",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-06-16",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-06-23",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-06-30",
+   "amount_minor": "3000",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-06-30",
+   "amount_minor": "3000",
+   "status": "ACTIVE",
+   "consumed": "3000"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-07-07",
+   "amount_minor": "4500",
+   "status": "ACTIVE",
+   "consumed": "4500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-07-14",
+   "amount_minor": "17500",
+   "status": "ACTIVE",
+   "consumed": "3500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-07-21",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-07-21",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-07-28",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-08-04",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-08-11",
+   "amount_minor": "2000",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-08-11",
+   "amount_minor": "13000",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-08-11",
+   "amount_minor": "15000",
+   "status": "ACTIVE",
+   "consumed": "15000"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-08-25",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "TWITCH",
+   "lot_date": "2025-08-28",
+   "amount_minor": "14500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-01",
+   "amount_minor": "500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-01",
+   "amount_minor": "7000",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-01",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-08",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-15",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-22",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-22",
+   "amount_minor": "7500",
+   "status": "REVERSED",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-29",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-29",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-09-29",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-10-06",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-10-13",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-10-13",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-10-20",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-11-10",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-11-17",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-11-24",
+   "amount_minor": "3000",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-11-24",
+   "amount_minor": "4500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-11-24",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-12-01",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-12-08",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-12-15",
+   "amount_minor": "10000",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-12-15",
+   "amount_minor": "10000",
+   "status": "ACTIVE",
+   "consumed": "10000"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-12-22",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2025-12-29",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-01-05",
+   "amount_minor": "7000",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-01-05",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7000"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-01-12",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-01-19",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-01-26",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-02-02",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-02-09",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-02-16",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-02-23",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-03-02",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-03-09",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-03-16",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-03-23",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-03-30",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-04-06",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-04-13",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-04-20",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-04-27",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "7500"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-05-04",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-05-11",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "Efectivo",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-05-18",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "2700"
+  },
+  {
+   "account": "Banco",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-05-25",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  },
+  {
+   "account": "PayPal",
+   "source": "CLIENT_WORK",
+   "lot_date": "2026-06-01",
+   "amount_minor": "7500",
+   "status": "ACTIVE",
+   "consumed": "0"
+  }
+ ],
+ "source_allocations": [
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4200",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-06-15",
+   "consumer_amount": "4200"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-06-09",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-06-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "3000",
+   "lot_date": "2025-06-30",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-06-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-07-21",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-06-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "2000",
+   "lot_date": "2025-08-11",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-06-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4300",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-07-15",
+   "consumer_amount": "4300"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "2500",
+   "lot_date": "2025-06-23",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-07-21",
+   "consumer_amount": "2500"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4400",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-08-15",
+   "consumer_amount": "4400"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "5000",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7000",
+   "lot_date": "2025-06-16",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4500",
+   "lot_date": "2025-07-07",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-07-28",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-09-08",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-09-22",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-09-29",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-10-20",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-11-10",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-12-01",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-12-08",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-12-22",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2026-01-12",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2026-02-02",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2026-02-23",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2026-03-23",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2026-04-06",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2026-04-27",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "2700",
+   "lot_date": "2026-05-18",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-08-28",
+   "consumer_amount": "131700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4500",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-09-15",
+   "consumer_amount": "4500"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "13000",
+   "lot_date": "2025-08-11",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-09-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7000",
+   "lot_date": "2025-09-01",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-09-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "5000",
+   "lot_date": "2025-06-23",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-09-22",
+   "consumer_amount": "7500"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "2500",
+   "lot_date": "2025-07-14",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-09-22",
+   "consumer_amount": "7500"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4600",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-10-15",
+   "consumer_amount": "4600"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4700",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-11-15",
+   "consumer_amount": "4700"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4800",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2025-12-15",
+   "consumer_amount": "4800"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "500",
+   "lot_date": "2025-09-01",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-12-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-09-29",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-12-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7500",
+   "lot_date": "2025-10-13",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-12-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4500",
+   "lot_date": "2025-11-24",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2025-12-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "4900",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2026-01-15",
+   "consumer_amount": "4900"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "1000",
+   "lot_date": "2025-07-14",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2026-02-02",
+   "consumer_amount": "1000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "5000",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2026-02-15",
+   "consumer_amount": "5000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "5100",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2026-03-15",
+   "consumer_amount": "5100"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "3000",
+   "lot_date": "2025-11-24",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2026-03-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "10000",
+   "lot_date": "2025-12-15",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2026-03-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "7000",
+   "lot_date": "2026-01-05",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2026-03-15",
+   "consumer_amount": "20000"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "500",
+   "lot_date": "2025-06-16",
+   "source": "CLIENT_WORK",
+   "consumer_on": "2026-03-30",
+   "consumer_amount": "500"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "5200",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2026-04-15",
+   "consumer_amount": "5200"
+  },
+  {
+   "kind": "CONSUMPTION",
+   "amount_minor": "5300",
+   "lot_date": "2025-06-02",
+   "source": "INITIAL",
+   "consumer_on": "2026-05-15",
+   "consumer_amount": "5300"
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2025-06",
+   "summary": {
+    "month": "2025-06-01",
+    "net_minor": 21300,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 25500,
+    "refunds_minor": 0,
+    "expenses_minor": 4200,
+    "overpaid_minor": 16875,
+    "collected_minor": 5625,
+    "generated_minor": 5625,
+    "income_by_source": {
+     "Trabajo del acuerdo": 25500
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 10500,
+     "Efectivo": 7500,
+     "Transferencia bancaria": 7500
+    },
+    "cash_received_minor": 25500,
+    "expenses_by_category": {
+     "Alimentación": 4200
+    },
+    "gross_received_minor": 25500,
+    "total_received_minor": 25500,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2025-07",
+   "summary": {
+    "month": "2025-07-01",
+    "net_minor": 30200,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 37000,
+    "refunds_minor": 2500,
+    "expenses_minor": 4300,
+    "overpaid_minor": 22500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 37000
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500,
+     "Efectivo": 12000,
+     "Transferencia bancaria": 15000
+    },
+    "cash_received_minor": 34500,
+    "expenses_by_category": {
+     "Alimentación": 4300
+    },
+    "gross_received_minor": 37000,
+    "total_received_minor": 34500,
+    "refund_transactions_minor": 2500
+   }
+  },
+  {
+   "month": "2025-08",
+   "summary": {
+    "month": "2025-08-01",
+    "net_minor": 40100,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 44500,
+    "refunds_minor": 0,
+    "expenses_minor": 4400,
+    "overpaid_minor": 22500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Twitch": 14500,
+     "Trabajo del acuerdo": 30000
+    },
+    "adjustments_minor": -131700,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 15000,
+     "Transferencia bancaria": 15000
+    },
+    "cash_received_minor": 30000,
+    "expenses_by_category": {
+     "Alimentación": 4400
+    },
+    "gross_received_minor": 30000,
+    "total_received_minor": 30000,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2025-09",
+   "summary": {
+    "month": "2025-09-01",
+    "net_minor": 33000,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 45000,
+    "refunds_minor": 7500,
+    "expenses_minor": 4500,
+    "overpaid_minor": 22500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 45000
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 15000,
+     "Efectivo": 22500,
+     "Transferencia bancaria": 0
+    },
+    "cash_received_minor": 37500,
+    "expenses_by_category": {
+     "Alimentación": 4500
+    },
+    "gross_received_minor": 45000,
+    "total_received_minor": 37500,
+    "refund_transactions_minor": 7500
+   }
+  },
+  {
+   "month": "2025-10",
+   "summary": {
+    "month": "2025-10-01",
+    "net_minor": 17900,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 22500,
+    "refunds_minor": 0,
+    "expenses_minor": 4600,
+    "overpaid_minor": 22500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 22500
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500,
+     "Efectivo": 7500,
+     "Transferencia bancaria": 7500
+    },
+    "cash_received_minor": 22500,
+    "expenses_by_category": {
+     "Alimentación": 4600
+    },
+    "gross_received_minor": 22500,
+    "total_received_minor": 22500,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2025-11",
+   "summary": {
+    "month": "2025-11-01",
+    "net_minor": 17800,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 22500,
+    "refunds_minor": 0,
+    "expenses_minor": 4700,
+    "overpaid_minor": 11250,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 22500
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500,
+     "Efectivo": 7500,
+     "Transferencia bancaria": 7500
+    },
+    "cash_received_minor": 22500,
+    "expenses_by_category": {
+     "Alimentación": 4700
+    },
+    "gross_received_minor": 22500,
+    "total_received_minor": 22500,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2025-12",
+   "summary": {
+    "month": "2025-12-01",
+    "net_minor": 35200,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 40000,
+    "refunds_minor": 0,
+    "expenses_minor": 4800,
+    "overpaid_minor": 16875,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 40000
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 10000,
+     "Efectivo": 22500,
+     "Transferencia bancaria": 7500
+    },
+    "cash_received_minor": 40000,
+    "expenses_by_category": {
+     "Alimentación": 4800
+    },
+    "gross_received_minor": 40000,
+    "total_received_minor": 40000,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2026-01",
+   "summary": {
+    "month": "2026-01-01",
+    "net_minor": 25100,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 30000,
+    "refunds_minor": 0,
+    "expenses_minor": 4900,
+    "overpaid_minor": 24375,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 30000
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500,
+     "Efectivo": 7500,
+     "Transferencia bancaria": 15000
+    },
+    "cash_received_minor": 30000,
+    "expenses_by_category": {
+     "Alimentación": 4900
+    },
+    "gross_received_minor": 30000,
+    "total_received_minor": 30000,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2026-02",
+   "summary": {
+    "month": "2026-02-01",
+    "net_minor": 24000,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 30000,
+    "refunds_minor": 1000,
+    "expenses_minor": 5000,
+    "overpaid_minor": 21500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 30000
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500,
+     "Efectivo": 15000,
+     "Transferencia bancaria": 6500
+    },
+    "cash_received_minor": 29000,
+    "expenses_by_category": {
+     "Alimentación": 5000
+    },
+    "gross_received_minor": 30000,
+    "total_received_minor": 29000,
+    "refund_transactions_minor": 1000
+   }
+  },
+  {
+   "month": "2026-03",
+   "summary": {
+    "month": "2026-03-01",
+    "net_minor": 31900,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 37500,
+    "refunds_minor": 500,
+    "expenses_minor": 5100,
+    "overpaid_minor": 22500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 37500
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 22500,
+     "Efectivo": 7000,
+     "Transferencia bancaria": 7500
+    },
+    "cash_received_minor": 37000,
+    "expenses_by_category": {
+     "Alimentación": 5100
+    },
+    "gross_received_minor": 37500,
+    "total_received_minor": 37000,
+    "refund_transactions_minor": 500
+   }
+  },
+  {
+   "month": "2026-04",
+   "summary": {
+    "month": "2026-04-01",
+    "net_minor": 24800,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 30000,
+    "refunds_minor": 0,
+    "expenses_minor": 5200,
+    "overpaid_minor": 22000,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 30000
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500,
+     "Efectivo": 15000,
+     "Transferencia bancaria": 7500
+    },
+    "cash_received_minor": 30000,
+    "expenses_by_category": {
+     "Alimentación": 5200
+    },
+    "gross_received_minor": 30000,
+    "total_received_minor": 30000,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2026-05",
+   "summary": {
+    "month": "2026-05-01",
+    "net_minor": 24700,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 30000,
+    "refunds_minor": 0,
+    "expenses_minor": 5300,
+    "overpaid_minor": 22500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 30000
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500,
+     "Efectivo": 7500,
+     "Transferencia bancaria": 15000
+    },
+    "cash_received_minor": 30000,
+    "expenses_by_category": {
+     "Alimentación": 5300
+    },
+    "gross_received_minor": 30000,
+    "total_received_minor": 30000,
+    "refund_transactions_minor": 0
+   }
+  },
+  {
+   "month": "2026-06",
+   "summary": {
+    "month": "2026-06-01",
+    "net_minor": 7500,
+    "rate_minor": 7500,
+    "extras_minor": 0,
+    "income_minor": 7500,
+    "refunds_minor": 0,
+    "expenses_minor": 0,
+    "overpaid_minor": 22500,
+    "collected_minor": 7500,
+    "generated_minor": 7500,
+    "income_by_source": {
+     "Trabajo del acuerdo": 7500
+    },
+    "adjustments_minor": 0,
+    "outstanding_minor": 0,
+    "received_by_method": {
+     "PayPal": 7500
+    },
+    "cash_received_minor": 7500,
+    "expenses_by_category": {},
+    "gross_received_minor": 7500,
+    "total_received_minor": 7500,
+    "refund_transactions_minor": 0
+   }
+  }
+ ],
+ "client_monthly": [
+  {
+   "month_key": "2025-06-01",
+   "generated_minor": "5625",
+   "paid_minor": "5625",
+   "outstanding_minor": "0",
+   "overpaid_minor": "16875"
+  },
+  {
+   "month_key": "2025-07-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500"
+  },
+  {
+   "month_key": "2025-08-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500"
+  },
+  {
+   "month_key": "2025-09-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500"
+  },
+  {
+   "month_key": "2025-10-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500"
+  },
+  {
+   "month_key": "2025-11-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "11250"
+  },
+  {
+   "month_key": "2025-12-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "16875"
+  },
+  {
+   "month_key": "2026-01-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "24375"
+  },
+  {
+   "month_key": "2026-02-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "21500"
+  },
+  {
+   "month_key": "2026-03-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500"
+  },
+  {
+   "month_key": "2026-04-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22000"
+  },
+  {
+   "month_key": "2026-05-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500"
+  },
+  {
+   "month_key": "2026-06-01",
+   "generated_minor": "7500",
+   "paid_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500"
+  },
+  {
+   "month_key": "2026-07-01",
+   "generated_minor": "7500",
+   "paid_minor": "1875",
+   "outstanding_minor": "5625",
+   "overpaid_minor": "5625"
+  },
+  {
+   "month_key": "2026-08-01",
+   "generated_minor": "7500",
+   "paid_minor": "0",
+   "outstanding_minor": "7500",
+   "overpaid_minor": "0"
+  }
+ ],
+ "series": [
+  {
+   "month": "2025-06-01",
+   "generated_minor": "5625",
+   "collected_minor": "5625",
+   "outstanding_minor": "0",
+   "overpaid_minor": "16875",
+   "cash_received_minor": "25500",
+   "income_minor": "25500",
+   "expenses_minor": "4200",
+   "net_minor": "21300",
+   "week_count": 3
+  },
+  {
+   "month": "2025-07-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500",
+   "cash_received_minor": "34500",
+   "income_minor": "37000",
+   "expenses_minor": "4300",
+   "net_minor": "30200",
+   "week_count": 4
+  },
+  {
+   "month": "2025-08-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500",
+   "cash_received_minor": "30000",
+   "income_minor": "44500",
+   "expenses_minor": "4400",
+   "net_minor": "40100",
+   "week_count": 4
+  },
+  {
+   "month": "2025-09-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500",
+   "cash_received_minor": "37500",
+   "income_minor": "45000",
+   "expenses_minor": "4500",
+   "net_minor": "33000",
+   "week_count": 4
+  },
+  {
+   "month": "2025-10-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500",
+   "cash_received_minor": "22500",
+   "income_minor": "22500",
+   "expenses_minor": "4600",
+   "net_minor": "17900",
+   "week_count": 4
+  },
+  {
+   "month": "2025-11-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "11250",
+   "cash_received_minor": "22500",
+   "income_minor": "22500",
+   "expenses_minor": "4700",
+   "net_minor": "17800",
+   "week_count": 4
+  },
+  {
+   "month": "2025-12-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "16875",
+   "cash_received_minor": "40000",
+   "income_minor": "40000",
+   "expenses_minor": "4800",
+   "net_minor": "35200",
+   "week_count": 4
+  },
+  {
+   "month": "2026-01-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "24375",
+   "cash_received_minor": "30000",
+   "income_minor": "30000",
+   "expenses_minor": "4900",
+   "net_minor": "25100",
+   "week_count": 4
+  },
+  {
+   "month": "2026-02-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "21500",
+   "cash_received_minor": "29000",
+   "income_minor": "30000",
+   "expenses_minor": "5000",
+   "net_minor": "24000",
+   "week_count": 4
+  },
+  {
+   "month": "2026-03-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500",
+   "cash_received_minor": "37000",
+   "income_minor": "37500",
+   "expenses_minor": "5100",
+   "net_minor": "31900",
+   "week_count": 4
+  },
+  {
+   "month": "2026-04-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22000",
+   "cash_received_minor": "30000",
+   "income_minor": "30000",
+   "expenses_minor": "5200",
+   "net_minor": "24800",
+   "week_count": 4
+  },
+  {
+   "month": "2026-05-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500",
+   "cash_received_minor": "30000",
+   "income_minor": "30000",
+   "expenses_minor": "5300",
+   "net_minor": "24700",
+   "week_count": 4
+  },
+  {
+   "month": "2026-06-01",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "overpaid_minor": "22500",
+   "cash_received_minor": "7500",
+   "income_minor": "7500",
+   "expenses_minor": "0",
+   "net_minor": "7500",
+   "week_count": 4
+  }
+ ],
+ "health": [
+  {
+   "health": {
+    "weeks_paid": 52,
+    "weeks_total": 59,
+    "weeks_on_time": 50,
+    "outstanding_minor": 13125,
+    "weeks_outstanding": 7,
+    "average_delay_days": 0.8,
+    "longest_delay_days": 24,
+    "oldest_outstanding_on": "2026-07-14"
+   }
+  }
+ ],
+ "extras": [
+  {
+   "extras": {
+    "count": 0,
+    "year_minor": 0,
+    "month_minor": 0,
+    "total_minor": 0
+   }
+  }
+ ],
+ "closures": [
+  {
+   "month": "2025-07-01",
+   "status": "CLOSED",
+   "generated_minor": "7500",
+   "collected_minor": "7500",
+   "outstanding_minor": "0",
+   "income_minor": "37000",
+   "expenses_minor": "4300",
+   "net_minor": "30200"
+  }
+ ],
+ "confirmations": [
+  {
+   "payment_amount_minor": "7500",
+   "payment_paid_at": "2026-01-26 11:00:00+01",
+   "payment_refunded_minor": "0",
+   "revoked": false,
+   "revoke_reason": null,
+   "signed": true,
+   "statement_version": "v3",
+   "changed": true,
+   "lines": "1"
+  },
+  {
+   "payment_amount_minor": "7500",
+   "payment_paid_at": "2026-03-16 11:00:00+01",
+   "payment_refunded_minor": "0",
+   "revoked": true,
+   "revoke_reason": "Enlace equivocado",
+   "signed": false,
+   "statement_version": null,
+   "changed": false,
+   "lines": "1"
+  },
+  {
+   "payment_amount_minor": "7500",
+   "payment_paid_at": "2026-03-23 11:00:00+01",
+   "payment_refunded_minor": "0",
+   "revoked": true,
+   "revoke_reason": "Reembolso registrado: Comisión",
+   "signed": false,
+   "statement_version": null,
+   "changed": true,
+   "lines": "1"
+  }
+ ],
+ "publications": [
+  {
+   "version_number": 1,
+   "status": "PUBLISHED",
+   "title_snapshot": "Semana 2",
+   "week": "2025-06-15",
+   "withdrawn": false
+  },
+  {
+   "version_number": 1,
+   "status": "PUBLISHED",
+   "title_snapshot": "Semana 3",
+   "week": "2025-06-22",
+   "withdrawn": false
+  },
+  {
+   "version_number": 1,
+   "status": "WITHDRAWN",
+   "title_snapshot": "Semana 31",
+   "week": "2026-01-22",
+   "withdrawn": true
+  }
+ ],
+ "attachments": [
+  {
+   "kind": "IMAGE",
+   "visibility": "PRIVATE",
+   "original_filename": "recibo.png",
+   "size_bytes": "16",
+   "entity_type": "PAYMENT",
+   "shared_with_client": true
+  }
+ ],
+ "audit_by_type": [
+  {
+   "event_type": "account.adjusted",
+   "n": "1"
+  },
+  {
+   "event_type": "account.created",
+   "n": "3"
+  },
+  {
+   "event_type": "agreement.paused",
+   "n": "1"
+  },
+  {
+   "event_type": "agreement.resumed",
+   "n": "1"
+  },
+  {
+   "event_type": "attachment.created",
+   "n": "1"
+  },
+  {
+   "event_type": "attachment.linked",
+   "n": "1"
+  },
+  {
+   "event_type": "attachment.shared",
+   "n": "1"
+  },
+  {
+   "event_type": "expense.created",
+   "n": "12"
+  },
+  {
+   "event_type": "income.created",
+   "n": "1"
+  },
+  {
+   "event_type": "month.closed",
+   "n": "1"
+  },
+  {
+   "event_type": "payment_confirmation.confirmed",
+   "n": "1"
+  },
+  {
+   "event_type": "payment_confirmation.requested",
+   "n": "3"
+  },
+  {
+   "event_type": "payment_confirmation.revoked",
+   "n": "1"
+  },
+  {
+   "event_type": "payment.created",
+   "n": "51"
+  },
+  {
+   "event_type": "payment.reallocated",
+   "n": "1"
+  },
+  {
+   "event_type": "payment.refunded",
+   "n": "4"
+  },
+  {
+   "event_type": "payment.voided",
+   "n": "1"
+  },
+  {
+   "event_type": "period.generated",
+   "n": "1"
+  },
+  {
+   "event_type": "transfer.created",
+   "n": "4"
+  },
+  {
+   "event_type": "week.published",
+   "n": "3"
+  },
+  {
+   "event_type": "week.withdrawn",
+   "n": "1"
+  },
+  {
+   "event_type": "workspace.created",
+   "n": "1"
+  }
+ ],
+ "notifications_by_type": [
+  {
+   "type": "PAYMENT_CONFIRMED",
+   "n": "1"
+  }
+ ],
+ "pauses": []
+}

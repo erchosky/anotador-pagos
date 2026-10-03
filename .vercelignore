@@ -1,0 +1,15 @@
+# What the build does not need. The CLI would otherwise upload the whole tree,
+# including development uploads and test artefacts (a previous deployment did).
+.git
+node_modules
+.next
+.uploads
+test-results
+playwright-report
+tests
+docs
+deliverables
+*.zip
+.env
+.env.*
+!.env.example

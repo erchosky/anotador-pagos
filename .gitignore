@@ -1,0 +1,27 @@
+node_modules/
+.next/
+.env
+.env.local
+.DS_Store
+/coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.env.local
+.env*.local
+.uploads/
+tests/e2e/.auth/
+test-results/
+playwright-report/
+
+# Archives made for auditors or by Finder never belong in the tree.
+*.zip
+
+# Local link to the Vercel project; ids only, but link state is per machine.
+.vercel/
+
+# Output of `pnpm package`: an archive of this tree does not belong inside it.
+deliverables/
+
+# Local import files for scripts/import-history.ts: figures of a real relationship never belong in git.
+imports/
