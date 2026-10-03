@@ -1,0 +1,27 @@
+{
+  "ownerUsername": "owner",
+  "clientUsername": "cliente",
+  "payments": [
+    {
+      "reference": "HIST-2027-01-BANK_TRANSFER",
+      "amountMinor": 40000,
+      "method": "BANK_TRANSFER",
+      "month": "2027-01",
+      "monthTotal": true,
+      "notes": "Total de enero por transferencia, según extracto; no consta en cuántos pagos llegó."
+    },
+    {
+      "reference": "HIST-2027-02-CASH-100",
+      "amountMinor": 10000,
+      "method": "CASH",
+      "month": "2027-02",
+      "notes": "Un pago de 100 € en efectivo; el día no consta."
+    },
+    {
+      "reference": "HIST-2027-02-07-CASH",
+      "amountMinor": 10000,
+      "method": "CASH",
+      "date": "2027-02-07"
+    }
+  ]
+}

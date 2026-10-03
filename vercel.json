@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
+  "regions": [
+    "fra1"
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/storage-cleanup",
+      "schedule": "20 3 * * *"
+    },
+    {
+      "path": "/api/cron/avisos",
+      "schedule": "10 7 * * *"
+    },
+    {
+      "path": "/api/cron/copia",
+      "schedule": "40 2 * * 1"
+    }
+  ]
+}

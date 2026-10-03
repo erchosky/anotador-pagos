@@ -1,0 +1,26 @@
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true
+minimumReleaseAgeExclude:
+  - '@next/env@16.3.3'
+  - '@next/eslint-plugin-next@16.3.3'
+  - '@next/swc-darwin-arm64@16.3.3'
+  - '@next/swc-darwin-x64@16.3.3'
+  - '@next/swc-linux-arm64-gnu@16.3.3'
+  - '@next/swc-linux-arm64-musl@16.3.3'
+  - '@next/swc-linux-x64-gnu@16.3.3'
+  - '@next/swc-linux-x64-musl@16.3.3'
+  - '@next/swc-win32-arm64-msvc@16.3.3'
+  - '@next/swc-win32-x64-msvc@16.3.3'
+  - eslint-config-next@16.3.3
+  - next@16.3.3
+
+# uuid <11.1.1 has a bounds-check advisory in v3/v5/v6 (GHSA-w5hq-g745-h8pq);
+# exceljs only calls v4, so it is unreachable here, and v11 keeps the CJS
+# entry point exceljs requires. Verified by tests/integration/exports.test.ts.
+# sharp <0.35.4 bundles a libheif with two advisories (GHSA-rgj7-g3m4-5g8c).
+# Next pulls it in for `next/image`, which is disabled here (images:
+# unoptimized), so it was unreachable; the override removes it anyway.
+overrides:
+  uuid@<11.1.1: '>=11.1.1'
+  sharp@<0.35.4: '>=0.35.4'
