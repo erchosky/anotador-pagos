@@ -1,6 +1,6 @@
 # Anotador Pagos · v3
 
-Para llevar las semanas de trabajo, los pagos del cliente y mis gastos sin acabar rebuscando entre mensajes y apuntes sueltos. Una web privada con dos cuentas fijas: **OWNER** y **CLIENT**. La interfaz está en español y el código, en inglés.
+Hice este anotador para llevar las semanas de trabajo, los pagos del cliente y mis gastos sin acabar rebuscando entre mensajes y apuntes sueltos. Es una web privada con dos cuentas fijas: **OWNER** y **CLIENT**. La interfaz está en español y el código, en inglés.
 
 Las cuentas se crean desde el servidor: aquí no hay registro ni invitaciones. El OWNER escribe y publica el informe semanal, apunta los pagos **cuando ya ha recibido el dinero** y ve qué semanas están cubiertas, pendientes o pagadas dos veces. También puede pedir al CLIENT que firme un pago registrado, cerrar el mes y llevar sus gastos. La firma deja constancia; no mueve dinero.
 
