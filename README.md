@@ -1,12 +1,12 @@
 # Anotador Pagos · v3
 
-Hice este anotador para llevar las semanas de trabajo, los pagos del cliente y mis gastos sin acabar rebuscando entre mensajes y apuntes sueltos. Es una web privada con dos cuentas fijas: **OWNER** y **CLIENT**. La interfaz está en español y el código, en inglés.
+Registro de semanas de trabajo, pagos recibidos y gastos, con dos cuentas de aplicación: propietario y cliente.
 
-Las cuentas se crean desde el servidor: aquí no hay registro ni invitaciones. El OWNER escribe y publica el informe semanal, apunta los pagos **cuando ya ha recibido el dinero** y ve qué semanas están cubiertas, pendientes o pagadas dos veces. También puede pedir al CLIENT que firme un pago registrado, cerrar el mes y llevar sus gastos. La firma deja constancia; no mueve dinero.
+El propietario prepara informes y registra los pagos; el cliente consulta el seguimiento y firma cuando se solicita. La firma deja constancia de un registro y no realiza una transferencia de dinero.
 
-El CLIENT ve sus semanas, el calendario de cobertura, los pagos, justificantes y firmas, y firma cuando se lo piden. Los pagos anteriores a la primera semana se guardan con la precisión que se conoce: si solo sabemos el mes, se guarda el mes. Inventarse el día sería echarle imaginación de más, chacho.
+[Dónde está el contexto](#dónde-está-el-contexto) · [Instalación y arranque](#instalación-y-arranque) · [Publicarlo](#publicarlo) · [Guardar una copia y recuperarla](#guardar-una-copia-y-recuperarla) · [Meter los pagos antiguos](#meter-los-pagos-antiguos) · [Comprobar que todo cuadra](#comprobar-que-todo-cuadra)
 
-Los otros ingresos del OWNER quedan fuera: no hay formulario de ingresos, Twitch, previsiones ni catálogo de fuentes en la interfaz (BUSINESS_RULES BR-80). Los pagos del CLIENT por PayPal se registran como cualquier otro pago.
+---
 
 ## Dónde está el contexto
 
@@ -16,7 +16,7 @@ La última revisión de seguridad está en [la auditoría del 15 de septiembre](
 
 **La especificación vive en [`docs/`](docs/)**. Para entender las reglas, empieza por [la especificación de producto](docs/PRODUCT_SPEC.md), [las reglas de negocio](docs/BUSINESS_RULES.md) y [el modelo de datos](docs/DATA_MODEL.md). Las decisiones de arquitectura están en [`docs/adr/`](docs/adr/).
 
-## Cómo arrancarlo
+## Instalación y arranque
 
 ```bash
 pnpm install
