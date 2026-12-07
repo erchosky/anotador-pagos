@@ -1,5 +1,10 @@
 # Anotador Pagos · v3
 
+Este proyecto está pensado para llevar las cuentas de los trabajos, los pagos y los gastos sin acabar con un montón de notas desperdigadas. Puedes registrar las semanas trabajadas, cuánto se ha pagado y preparar informes para tenerlo todo a mano.
+
+Hay una parte para el propietario y otra para el cliente, que puede consultar los registros y firmar cuando corresponda. La firma deja constancia del registro; la app no mueve dinero ni hace transferencias.
+
+
 Registro de semanas de trabajo, pagos recibidos y gastos, con dos cuentas de aplicación: propietario y cliente.
 
 El propietario prepara informes y registra los pagos; el cliente consulta el seguimiento y firma cuando se solicita. La firma deja constancia de un registro y no realiza una transferencia de dinero.
