@@ -13,6 +13,10 @@ El propietario prepara informes y registra los pagos; el cliente consulta el seg
 
 ---
 
+## Por dónde empezaría
+
+Yo lo probaría con una semana inventada. Primero apunto las horas y un gasto, después marco un cobro que ya ha llegado y al final abro la cuenta del cliente para revisar cómo se ve ese mismo registro. Así se entiende por qué horas, pagos y firmas tienen su propio sitio.
+
 ## Dónde está el contexto
 
 La v3 juntó dos bases de código anteriores: [cambios de la v3](docs/CHANGELOG_V3.md). El esquema está en `supabase/schema/`, dividido en 11 archivos por dominio ([guía del esquema](supabase/SCHEMA.md)). En `supabase/migrations/` están las migraciones que necesita una base existente para llegar a ese estado. Las 54 migraciones históricas de producción se conservan en la etiqueta de Git `legacy-sql-0001-0054`: [reorganización de SQL, apartado F](docs/SQL_REWORK_CHANGELOG.md).
