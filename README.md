@@ -21,7 +21,7 @@ Yo lo probaría con una semana inventada. Primero apunto las horas y un gasto, d
 
 La v3 juntó dos bases de código anteriores: [cambios de la v3](docs/CHANGELOG_V3.md). El esquema está en `supabase/schema/`, dividido en 11 archivos por dominio ([guía del esquema](supabase/SCHEMA.md)). En `supabase/migrations/` están las migraciones que necesita una base existente para llegar a ese estado. Las 54 migraciones históricas de producción se conservan en la etiqueta de Git `legacy-sql-0001-0054`: [reorganización de SQL, apartado F](docs/SQL_REWORK_CHANGELOG.md).
 
-La última revisión de seguridad está en [la auditoría del 15 de septiembre](docs/AUDIT_2026-09-15.md) y el cierre de la V1, en [el estado del proyecto](docs/PROJECT_STATUS.md).
+El modelo de seguridad está en [docs/SECURITY.md](docs/SECURITY.md).
 
 **La especificación vive en [`docs/`](docs/)**. Para entender las reglas, empieza por [la especificación de producto](docs/PRODUCT_SPEC.md), [las reglas de negocio](docs/BUSINESS_RULES.md) y [el modelo de datos](docs/DATA_MODEL.md). Las decisiones de arquitectura están en [`docs/adr/`](docs/adr/).
 

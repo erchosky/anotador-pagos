@@ -8,10 +8,6 @@
 > - Payment confirmations are optional evidence after payment registration
 
 
-> The deployment happened: `anotador-pagos-v3` on Vercel against Supabase
-> project `tu-proyecto-supabase`. What was actually done, and what remains, is
-> in [DEPLOY_RUNBOOK](DEPLOY_RUNBOOK.md); this file is the generic runbook.
-
 The runbook for putting Anotador Pagos in front of the two people who use it.
 
 Everything here has been prepared and, where it can run without cloud
@@ -213,8 +209,7 @@ after 0051, then `pnpm preflight`: «schema version» must answer
 
 **Applied on 2026-09-17** (0051, then 0052; ledger 56 rows), verified with the
 same queries the preflight runs, data unchanged, option-B and refund smokes
-inside a rolled-back transaction all green; deployed to Vercel the same day
-(docs/FINAL_V1_AUDIT.md, docs/V1_FINAL_STATUS.md).
+inside a rolled-back transaction all green; deployed to Vercel the same day.
 
 ## 13f · Migration 0053 and the September reset (2026-09-17)
 
