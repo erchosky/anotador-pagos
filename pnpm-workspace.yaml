@@ -21,6 +21,11 @@ minimumReleaseAgeExclude:
 # sharp <0.35.4 bundles a libheif with two advisories (GHSA-rgj7-g3m4-5g8c).
 # Next pulls it in for `next/image`, which is disabled here (images:
 # unoptimized), so it was unreachable; the override removes it anyway.
+# Parches de seguridad en dependencias indirectas.
 overrides:
+  'brace-expansion@>=5.0.0 <5.0.12': '^5.0.12'
+  'unzipper': '^0.12.5'
+  'vite': '^8.4.5'
+  'zod@>=4.0.0 <4.6.6': '^4.6.7'
   uuid@<11.1.1: '>=11.1.1'
   sharp@<0.35.4: '>=0.35.4'

@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   typedRoutes: true,
+  // Loaded from node_modules at run time: bundling it would follow the optional S3 reader of its
+  // unzip library, which needs a package this application does not use.
+  serverExternalPackages: ['exceljs'],
   // The application never uses `next/image`: attachments are served through
   // signed URLs and rendered with plain <img>. Turning the optimiser off
   // closes the `/_next/image` endpoint, which is the only place `sharp` (and
