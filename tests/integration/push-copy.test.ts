@@ -65,6 +65,8 @@ describe('push copy from real notifications', () => {
 
   it('a newly published installment carries its amount, and a signed-for notice the CLIENT’s name', async () => {
     const period = await firstPeriod();
+    const noticeDay = await asService(async (c) => (await c.query<{ d: string }>("select ((now() at time zone 'Europe/Madrid')::date - 3)::text as d")).rows[0]!.d);
+    const shortDay = (iso: string) => `${Number(iso.slice(8))} ${['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sept', 'oct', 'nov', 'dic'][Number(iso.slice(5, 7)) - 1]}`;
     await asUser(world.ownerId, async (c) => {
       const report = await c.query<{ id: string }>('select public.ensure_weekly_report($1) as id', [period.id]);
       await c.query(`select public.save_weekly_report_draft($1, 1, 'Cuota', $2::jsonb)`, [
@@ -78,8 +80,9 @@ describe('push copy from real notifications', () => {
     );
 
     await asUser(world.clientId, (c) =>
-      c.query("select public.submit_payment_notice(7500, '2026-06-08'::date, $1, null, null)", [world.methods.paypal]),
+      // A notice only accepts recent days, so the date moves with the calendar.
+      c.query('select public.submit_payment_notice(7500, $2::date, $1, null, null)', [world.methods.paypal, noticeDay]),
     );
-    expect(await copyOf('PAYMENT_NOTICE_SUBMITTED', world.ownerId)).toBe('Ana dice que te ha pagado · 75 € el 8 jun. Revísalo y apúntalo.');
+    expect(await copyOf('PAYMENT_NOTICE_SUBMITTED', world.ownerId)).toBe(`Ana dice que te ha pagado · 75 € el ${shortDay(noticeDay)}. Revísalo y apúntalo.`);
   });
 });

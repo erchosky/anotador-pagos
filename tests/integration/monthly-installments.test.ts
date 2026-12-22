@@ -17,6 +17,17 @@ import { addDays, installmentOf, installmentsOfMonth } from '../../src/shared/da
 const TODAY = '2026-09-17';
 const TOKEN = 'k'.repeat(40);
 
+/** The day it really is for the database, in the zone of the workspace: some read models answer relative to it. */
+const realToday = () => asService(async (c) => (await c.query<{ d: string }>("select (now() at time zone 'Europe/Madrid')::date::text as d")).rows[0]!.d);
+
+/** Months after September that have already started when the suite runs: the script publishes them whole and unpaid. */
+async function monthsSinceSeptember(): Promise<string[]> {
+  const current = `${(await realToday()).slice(0, 7)}-01`;
+  const months: string[] = [];
+  for (let key = '2026-10-01'; key <= current; key = `${addDays(key, 31).slice(0, 7)}-01`) months.push(key);
+  return months;
+}
+
 async function septemberWorld(): Promise<World> {
   const world = await setupWorld({ startsOn: '2026-09-01' });
   await ensurePeriods(world, TODAY);
@@ -129,7 +140,15 @@ describe('the monthly grid (tests 1–4 of §50)', () => {
     ]);
     // Coverage: the OWNER's dashboard figure for the month in progress, and the installments owed so far.
     const coverage = await asUser(world.ownerId, async (c) => (await c.query<{ r: { current_month: { due_minor: number; paid_minor: number; outstanding_minor: number; installments: number; rate_minor: number }; weeks_due: number; outstanding_minor: number } }>('select public.coverage_summary($1) as r', [world.agreementId])).rows[0]!.r);
-    expect(coverage.current_month).toMatchObject({ due_minor: 30000, paid_minor: 0, outstanding_minor: 30000, installments: 4, rate_minor: 30000 });
+    // `current_month` follows the real calendar: a month without rows owes nothing yet, and once started it owes the whole rate.
+    const today = await realToday();
+    const started = today < '2026-11-01';
+    expect(coverage.current_month).toMatchObject(started ? { due_minor: 30000, paid_minor: 0, outstanding_minor: 30000, installments: 4, rate_minor: 30000 } : { due_minor: 0, installments: 0, rate_minor: 30000 });
+    if (!started) {
+      await ensurePeriods(world, today);
+      const later = await asUser(world.ownerId, async (c) => (await c.query<{ r: { current_month: Record<string, number> } }>('select public.coverage_summary($1) as r', [world.agreementId])).rows[0]!.r);
+      expect(later.current_month).toMatchObject({ due_minor: 30000, paid_minor: 0, outstanding_minor: 30000, installments: 4, rate_minor: 30000 });
+    }
   });
 
   it('refuses a row off the monthly grid at the table itself', async () => {
@@ -277,7 +296,9 @@ describe('the extra (§52)', () => {
     // The coverage figures know nothing of the extra: outstanding is the debt only.
     const coverage = await asUser(world.ownerId, async (c) => (await c.query<{ r: { credit_minor: number; overpaid_minor: number; current_month: { paid_minor: number } } }>('select public.coverage_summary($1) as r', [world.agreementId])).rows[0]!.r);
     expect(coverage).toMatchObject({ credit_minor: 0, overpaid_minor: 0 });
-    expect(coverage.current_month.paid_minor).toBe(7500);
+    // Only September was paid; in any other month the figure in progress is zero.
+    expect(coverage.current_month.paid_minor).toBe((await realToday()) < '2026-10-01' ? 7500 : 0);
+    expect((await month(world, '2026-09-01'))!.paid).toBe(7500);
   });
 
   it('9–11 · the CLIENT sees the signed extra; the snapshot keeps it; a second signature is refused', async () => {
@@ -405,17 +426,20 @@ describe('the production history (§53)', () => {
       }));
 
     const after = await check();
+    const later = await monthsSinceSeptember();
     expect(after.agreement).toEqual([{ starts_on: '2026-07-01', amount_minor: '30000', effective_from: '2026-07-01', until: null }]);
     expect(after.months).toEqual([
       { m: '2026-07-01', n: 4, due: '30000', paid: '30000' },
       { m: '2026-08-01', n: 4, due: '30000', paid: '30000' },
       { m: '2026-09-01', n: 4, due: '30000', paid: '7500' },
+      ...later.map((m) => ({ m, n: 4, due: '30000', paid: '0' })),
     ]);
-    expect(after.grid).toEqual([
+    expect(after.grid.slice(0, 12)).toEqual([
       '07-01..07-07', '07-08..07-14', '07-15..07-21', '07-22..07-31',
       '08-01..08-07', '08-08..08-14', '08-15..08-21', '08-22..08-31',
       '09-01..09-07', '09-08..09-14', '09-15..09-21', '09-22..09-30',
     ]);
+    expect(after.grid).toHaveLength(12 + later.length * 4);
     expect(after.real).toEqual({ a: '7500', u: '0', s: 'RECORDED' });
     expect(Object.fromEntries(after.history.map((h) => [h.ref, h.alloc]))).toEqual({ 'HIST-2026-07-PAYPAL': '15000', 'HIST-2026-07-CASH': '15000', 'HIST-2026-08-PAYPAL-75': '7500', 'HIST-2026-08-CASH-75': '7500', 'HIST-2026-08-CASH-100': '10000', 'HIST-2026-08-PAYPAL-50': '5000' });
     expect(after.big).toBe(0);
@@ -431,6 +455,7 @@ describe('the production history (§53)', () => {
       { month_key: '2026-07-01', generated_minor: '30000', paid_minor: '30000', outstanding_minor: '0' },
       { month_key: '2026-08-01', generated_minor: '30000', paid_minor: '30000', outstanding_minor: '0' },
       { month_key: '2026-09-01', generated_minor: '30000', paid_minor: '7500', outstanding_minor: '22500' },
+      ...later.map((month_key) => ({ month_key, generated_minor: '30000', paid_minor: '0', outstanding_minor: '30000' })),
     ]);
 
     // Idempotent: a second run changes nothing and logs nothing.

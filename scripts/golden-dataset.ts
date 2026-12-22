@@ -300,7 +300,7 @@ export async function snapshot(client: Client, workspace: string): Promise<Recor
     attachments: await q(`select a.kind::text, a.visibility::text, v.original_filename, v.size_bytes::text, l.entity_type::text, l.shared_with_client
                             from public.attachments a join public.attachment_versions v on v.attachment_id = a.id join public.attachment_links l on l.attachment_id = a.id
                            where a.workspace_id = $1 order by v.original_filename, l.entity_type`),
-    audit_by_type: await q(`select event_type, count(*)::text as n from public.audit_events where workspace_id = $1 group by event_type order by event_type`),
+    audit_by_type: await q(`select event_type, count(*)::text as n from public.audit_events where workspace_id = $1 group by event_type order by event_type collate "C"`),
     notifications_by_type: await q(`select type::text, count(*)::text as n from public.notifications where workspace_id = $1 group by type order by type`),
     pauses: await q(`select starts_on::text, ends_on::text, reason from public.agreement_pauses where workspace_id = $1 order by starts_on`),
   };
@@ -313,6 +313,8 @@ async function main(): Promise<void> {
   const years = yearsArg >= 0 ? Number(process.argv[yearsArg + 1]) : 1;
   const client = new Client(databaseConnection(url));
   await client.connect();
+  // The snapshot prints timestamps with an offset: fix it, or the lock file only matches on a server set to Madrid.
+  await client.query("set time zone 'Europe/Madrid'");
   try {
     const ctx = await tellTheStory(client, years);
     if (!process.argv.includes('--no-snapshot')) {

@@ -5215,18 +5215,6 @@
    "n": "1"
   },
   {
-   "event_type": "payment_confirmation.confirmed",
-   "n": "1"
-  },
-  {
-   "event_type": "payment_confirmation.requested",
-   "n": "3"
-  },
-  {
-   "event_type": "payment_confirmation.revoked",
-   "n": "1"
-  },
-  {
    "event_type": "payment.created",
    "n": "51"
   },
@@ -5240,6 +5228,18 @@
   },
   {
    "event_type": "payment.voided",
+   "n": "1"
+  },
+  {
+   "event_type": "payment_confirmation.confirmed",
+   "n": "1"
+  },
+  {
+   "event_type": "payment_confirmation.requested",
+   "n": "3"
+  },
+  {
+   "event_type": "payment_confirmation.revoked",
    "n": "1"
   },
   {

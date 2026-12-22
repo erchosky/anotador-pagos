@@ -178,4 +178,11 @@ jobs:
         run: |
           psql "$DATABASE_URL" -c 'create database anotador_restore'
           DATABASE_URL="$RESTORE_DATABASE_URL" pnpm db:bootstrap
+          # As RECOVERY.md says: the identities first, with the same emails; the backup brings the rest.
+          account() { DATABASE_URL="$RESTORE_DATABASE_URL" pnpm account:create "$@" --password 'only-for-this-drill' --accounts-only; }
+          account --role owner  --email owner@local.test    --username owner
+          account --role client --email cliente@local.test  --username cliente
+          account --role client --email clienteb@local.test --username clienteb
+          # The destination is a new server: its file store is empty too, and restore refuses to overwrite one.
+          mv .uploads .uploads-origin
           pnpm restore /tmp/drill
