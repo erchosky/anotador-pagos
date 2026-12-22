@@ -41,10 +41,19 @@ export function ComparisonBars({
   }
 
   const max = niceMax(Math.max(...points.flatMap((point) => [point.primary, point.secondary ?? 0])));
-  const width = Math.max(points.length * 56, 280);
-  const height = 160;
-  const barWidth = 16;
-  const gap = 6;
+  // Con pocos periodos cabe el importe encima de cada barra; con muchos queda en el `title` y en la tabla.
+  const showAmounts = points.length <= 6;
+  const bar = (amount: Minor, tone: string) => (
+    <div className="flex h-full max-w-12 flex-1 flex-col justify-end">
+      {showAmounts ? (
+        <span className="mb-1 self-center whitespace-nowrap text-xs tabular text-muted">{formatMoney(amount)}</span>
+      ) : null}
+      <div
+        className={cn('min-h-0.5 rounded-t-sm transition-[height] duration-300', tone)}
+        style={{ height: `${(amount / max) * (showAmounts ? 85 : 100)}%` }}
+      />
+    </div>
+  );
 
   return (
     <figure className={cn('space-y-2', className)}>
@@ -59,64 +68,27 @@ export function ComparisonBars({
         </span>
       </div>
 
-      <div className="-mx-1 overflow-x-auto px-1">
-        <svg
-          viewBox={`0 0 ${width} ${height}`}
-          className="h-40 w-full min-w-[280px]"
-          role="img"
-          aria-label={caption}
-          preserveAspectRatio="none"
-        >
-          {[0.25, 0.5, 0.75, 1].map((step) => (
-            <line
-              key={step}
-              x1={0}
-              x2={width}
-              y1={height - 24 - (height - 40) * step}
-              y2={height - 24 - (height - 40) * step}
-              stroke="var(--border)"
-              strokeWidth={1}
-            />
+      {/* HTML y CSS: las barras ocupan el ancho que haya y el texto nunca se deforma. */}
+      <div className="overflow-x-auto" role="img" aria-label={caption}>
+        <div className="flex h-48 min-w-full gap-3 border-b border-border">
+          {points.map((point) => (
+            <div
+              key={point.label}
+              className="flex h-full min-w-10 flex-1 items-end justify-center gap-1.5 pt-1"
+              title={`${point.label}: ${primaryLabel} ${formatMoney(point.primary)} · ${secondaryLabel} ${formatMoney(point.secondary ?? 0)}`}
+            >
+              {bar(point.primary, 'bg-accent')}
+              {point.secondary !== undefined ? bar(point.secondary, 'bg-positive') : null}
+            </div>
           ))}
-
-          {points.map((point, index) => {
-            const slot = index * 56 + 12;
-            const primaryHeight = ((height - 40) * point.primary) / max;
-            const secondaryHeight = ((height - 40) * (point.secondary ?? 0)) / max;
-
-            return (
-              <g key={point.label}>
-                <rect
-                  x={slot}
-                  y={height - 24 - primaryHeight}
-                  width={barWidth}
-                  height={Math.max(primaryHeight, point.primary > 0 ? 2 : 0)}
-                  rx={3}
-                  fill="var(--accent)"
-                />
-                {point.secondary !== undefined ? (
-                  <rect
-                    x={slot + barWidth + gap}
-                    y={height - 24 - secondaryHeight}
-                    width={barWidth}
-                    height={Math.max(secondaryHeight, point.secondary > 0 ? 2 : 0)}
-                    rx={3}
-                    fill="var(--positive)"
-                  />
-                ) : null}
-                <text
-                  x={slot + barWidth + gap / 2}
-                  y={height - 8}
-                  textAnchor="middle"
-                  fontSize={11}
-                  fill="var(--muted)"
-                >
-                  {point.label}
-                </text>
-              </g>
-            );
-          })}
-        </svg>
+        </div>
+        <div className="flex min-w-full gap-3 pt-1.5">
+          {points.map((point) => (
+            <span key={point.label} className="min-w-10 flex-1 text-center text-sm text-muted">
+              {point.label}
+            </span>
+          ))}
+        </div>
       </div>
 
       <figcaption className="sr-only">

@@ -133,7 +133,7 @@ async function main() {
 
     const setup = await client.query<{ setup: { workspace_id: string; agreement_id: string } }>(
       'select public.setup_workspace($1, $2, $3, $4, $5::date, $6::bigint, $7) as setup',
-      [ownerId, 'Cliente', 'Anotador Pagos', 'Acuerdo mensual', '2026-06-01', 30000, 'Europe/Madrid'],
+      [ownerId, 'Vera', 'Anotador Pagos', 'Acuerdo mensual', '2026-06-01', 30000, 'Europe/Madrid'],
     );
     const { workspace_id: workspaceId, agreement_id: agreementId } = setup.rows[0]!.setup;
 

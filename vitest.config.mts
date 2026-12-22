@@ -25,6 +25,8 @@ export default defineConfig({
           name: 'dom',
           include: ['src/**/*.test.tsx'],
           environment: 'jsdom',
+          // Node 25+ define su propio `localStorage` y taparía el de jsdom.
+          execArgv: ['--no-experimental-webstorage'],
         },
       },
       {
