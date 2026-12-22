@@ -223,7 +223,7 @@ period start, the period cron runs daily, `app.schema_version()` answers
 `v1.1-2026-09-17`. Apply through the MCP after 0052.
 
 Then, once, the maintenance script
-`supabase/maintenance/2026-09-17_reset_to_september.sql` (not a migration:
+`supabase/maintenance/archive/2026-09-17_reset_to_september.sql` (not a migration:
 it is data, and it is idempotent). It removes the trial data (every period,
 allocation, payment, ledger transaction and confirmation created while
 testing, including the 5 000 € one), keeps the six historical payments of

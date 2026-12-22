@@ -59,7 +59,7 @@ it back:
 ## What is left before production
 
 1. A Supabase project: URL, anon key, service role key, database URL.
-2. `pnpm db:push` (or apply `supabase/migrations` in order) against it.
+2. `DATABASE_URL=… pnpm db:bootstrap` against it.
 3. `pnpm account:create --role owner …` then `--role client …`.
 4. Storage buckets `attachments`, `thumbnails`, `exports`, all private.
 5. `pg_cron` enabled so `0022_cron.sql` schedules the automations.
